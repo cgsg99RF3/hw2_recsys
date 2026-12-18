@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+implicit
+sentence-transformers
+nbformat
+jupyter
+torch
+pyarrow
